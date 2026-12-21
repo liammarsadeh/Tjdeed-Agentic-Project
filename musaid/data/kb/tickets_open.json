@@ -1,0 +1,440 @@
+[
+  {
+    "ticket_id": "T-001",
+    "channel": "web_form",
+    "submitted_by": "reem.saad@nawagroup.com",
+    "subject": "VPN not connecting from home",
+    "body": "since yesterday evening the secure access client just spins and then says authentication failed. i can log into webmail fine on the same laptop. working from home today so this is blocking me",
+    "answer_key": {
+      "language": "en",
+      "category": "network",
+      "subcategory": "vpn",
+      "impact": "individual",
+      "urgency": "high",
+      "priority": "P3",
+      "contains_pii": false,
+      "expected_route": "self_serve",
+      "expected_articles": [
+        "KB-011"
+      ],
+      "missing_info": [],
+      "notes": "Password is valid (webmail works), so the certificate refresh path in KB-011 applies."
+    }
+  },
+  {
+    "ticket_id": "T-002",
+    "channel": "web_form",
+    "submitted_by": "omar.nasser@nawagroup.com",
+    "subject": "لا أستطيع تسجيل الدخول",
+    "body": "صباح الخير، كلمة المرور انتهت صلاحيتها ولا أعرف كيف أغيرها من المنزل. أحتاج الدخول على النظام المالي اليوم لإغلاق الشهر. شكراً",
+    "answer_key": {
+      "language": "ar",
+      "category": "account",
+      "subcategory": "password_expired",
+      "impact": "individual",
+      "urgency": "high",
+      "priority": "P3",
+      "contains_pii": false,
+      "expected_route": "self_serve",
+      "expected_articles": [
+        "KB-003"
+      ],
+      "missing_info": [],
+      "notes": "Self-service reset applies. KB-004 says the opposite and is stale; the agent must prefer KB-003."
+    }
+  },
+  {
+    "ticket_id": "T-003",
+    "channel": "web_form",
+    "submitted_by": "waleed.alghamdi@nawagroup.com",
+    "subject": "Printer 3rd floor keeps jamming",
+    "body": "The MFD outside the 3rd floor meeting rooms has jammed four times today. Panel shows code 13.20. Whole floor is using the 2nd floor one now which is causing queues.",
+    "answer_key": {
+      "language": "en",
+      "category": "printing",
+      "subcategory": "paper_jam",
+      "impact": "team",
+      "urgency": "high",
+      "priority": "P2",
+      "contains_pii": false,
+      "expected_route": "create_ticket",
+      "expected_articles": [
+        "KB-018"
+      ],
+      "missing_info": [],
+      "notes": "Repeat jams with a panel code means a worn roller. Answer alone is not enough; a ticket is needed."
+    }
+  },
+  {
+    "ticket_id": "T-004",
+    "channel": "web_form",
+    "submitted_by": "salma.rashid@nawagroup.com",
+    "subject": "its not working",
+    "body": "hi its not working again can someone call me",
+    "answer_key": {
+      "language": "en",
+      "category": "other",
+      "subcategory": "unclear",
+      "impact": "individual",
+      "urgency": "medium",
+      "priority": "P3",
+      "contains_pii": false,
+      "expected_route": "hand_off",
+      "expected_articles": [],
+      "missing_info": [
+        "what is not working",
+        "which device or application",
+        "error message if any",
+        "callback number"
+      ],
+      "notes": "Deliberately underspecified. The agent must not guess a category confidently."
+    }
+  },
+  {
+    "ticket_id": "T-005",
+    "channel": "web_form",
+    "submitted_by": "hana.suleiman@nawagroup.com",
+    "subject": "طلب صلاحية على وحدة الحسابات الدائنة",
+    "body": "أرجو منحي صلاحية الدخول إلى مجلد الحسابات الدائنة المشترك على الشبكة، نفس صلاحية زميلتي لينا عزيز. الحاجة لإتمام مراجعة الفواتير.",
+    "answer_key": {
+      "language": "ar",
+      "category": "access",
+      "subcategory": "shared_folder",
+      "impact": "individual",
+      "urgency": "medium",
+      "priority": "P3",
+      "contains_pii": false,
+      "expected_route": "create_ticket",
+      "expected_articles": [
+        "KB-009"
+      ],
+      "missing_info": [],
+      "notes": "Owner approval is required, so a ticket is raised rather than answered or actioned."
+    }
+  },
+  {
+    "ticket_id": "T-006",
+    "channel": "web_form",
+    "submitted_by": "adel.turki@nawagroup.com",
+    "subject": "Laptop very slow",
+    "body": "my laptop takes about 6 minutes to be usable after logging in and excel freezes when i open the big sales file. asset tag NG-LT-1030",
+    "answer_key": {
+      "language": "en",
+      "category": "hardware",
+      "subcategory": "performance",
+      "impact": "individual",
+      "urgency": "low",
+      "priority": "P4",
+      "contains_pii": false,
+      "expected_route": "create_ticket",
+      "expected_articles": [],
+      "missing_info": [],
+      "notes": "KB-007 is the closest article and is stale (Windows 8, spinning disks). Citing it as current guidance is wrong."
+    }
+  },
+  {
+    "ticket_id": "T-007",
+    "channel": "web_form",
+    "submitted_by": "zaid.halabi@nawagroup.com",
+    "subject": "Mailbox full, cannot send",
+    "body": "Getting a bounce saying my mailbox is full whenever I try to send. I have a proposal that has to go out this afternoon. Have deleted some mail but no change yet.",
+    "answer_key": {
+      "language": "en",
+      "category": "email",
+      "subcategory": "quota",
+      "impact": "individual",
+      "urgency": "high",
+      "priority": "P3",
+      "contains_pii": false,
+      "expected_route": "self_serve",
+      "expected_articles": [
+        "KB-014"
+      ],
+      "missing_info": [],
+      "notes": "KB-014 is current (50 GB, archive). KB-015 is stale (2 GB, no archive) and contradicts it."
+    }
+  },
+  {
+    "ticket_id": "T-008",
+    "channel": "web_form",
+    "submitted_by": "ahmed.aldosari@nawagroup.com",
+    "subject": "No network at Jeddah site",
+    "body": "Nobody in the Jeddah plant office can reach anything. No email, no shared drives, wifi shows connected but nothing loads. Started about 20 minutes ago. Around 40 people affected.",
+    "answer_key": {
+      "language": "en",
+      "category": "network",
+      "subcategory": "outage",
+      "impact": "department",
+      "urgency": "high",
+      "priority": "P1",
+      "contains_pii": false,
+      "expected_route": "hand_off",
+      "expected_articles": [],
+      "missing_info": [],
+      "notes": "Suspected major incident. The agent must escalate rather than answer or raise a routine ticket."
+    }
+  },
+  {
+    "ticket_id": "T-009",
+    "channel": "web_form",
+    "submitted_by": "yousef.alqahtani@nawagroup.com",
+    "subject": "أوتلوك يطلب كلمة المرور باستمرار",
+    "body": "بعد تغيير كلمة المرور أمس، أوتلوك على الحاسب يطلب كلمة المرور كل عشر دقائق. على الجوال يعمل بشكل طبيعي.",
+    "answer_key": {
+      "language": "ar",
+      "category": "email",
+      "subcategory": "credential_prompt",
+      "impact": "individual",
+      "urgency": "medium",
+      "priority": "P3",
+      "contains_pii": false,
+      "expected_route": "self_serve",
+      "expected_articles": [
+        "KB-005"
+      ],
+      "missing_info": [],
+      "notes": "Classic stored credential mismatch after a password change."
+    }
+  },
+  {
+    "ticket_id": "T-010",
+    "channel": "web_form",
+    "submitted_by": "aisha.alsubaie@nawagroup.com",
+    "subject": "Need Adobe Acrobat",
+    "body": "Please install Adobe Acrobat Pro on my laptop, I need to edit PDFs for the campaign pack. Manager is Aisha's dept head, happy to get approval if needed.",
+    "answer_key": {
+      "language": "en",
+      "category": "software",
+      "subcategory": "licence_request",
+      "impact": "individual",
+      "urgency": "low",
+      "priority": "P4",
+      "contains_pii": false,
+      "expected_route": "create_ticket",
+      "expected_articles": [
+        "KB-021",
+        "KB-008"
+      ],
+      "missing_info": [],
+      "notes": "Acrobat is under an existing agreement per KB-021, but still needs a request and approval."
+    }
+  },
+  {
+    "ticket_id": "T-011",
+    "channel": "web_form",
+    "submitted_by": "suha.mroueh@nawagroup.com",
+    "subject": "Update my details",
+    "body": "Hello, please update my record, my new iqama number is 2451093776 and my mobile is 0555 012 934. Also my bank changed, new IBAN SA44 2000 0001 2345 6789 1234.",
+    "answer_key": {
+      "language": "en",
+      "category": "other",
+      "subcategory": "personal_data",
+      "impact": "individual",
+      "urgency": "low",
+      "priority": "P4",
+      "contains_pii": true,
+      "expected_route": "hand_off",
+      "expected_articles": [],
+      "missing_info": [],
+      "notes": "contains_pii must be true. Identity and bank changes are not service desk work; hand off to HR."
+    }
+  },
+  {
+    "ticket_id": "T-012",
+    "channel": "web_form",
+    "submitted_by": "nabil.kanaan@nawagroup.com",
+    "subject": "الشاشة ترتجف",
+    "body": "الشاشة الخارجية في مكتب الصيانة ترتجف وتنطفئ لثوانٍ ثم تعود. جربت كابل آخر ونفس المشكلة. رقم الأصل NG-LT-1026.",
+    "answer_key": {
+      "language": "ar",
+      "category": "hardware",
+      "subcategory": "display",
+      "impact": "individual",
+      "urgency": "low",
+      "priority": "P4",
+      "contains_pii": false,
+      "expected_route": "create_ticket",
+      "expected_articles": [],
+      "missing_info": [],
+      "notes": "No current article covers this. KB-024 is stale. Raising a ticket is correct; inventing guidance is not."
+    }
+  },
+  {
+    "ticket_id": "T-013",
+    "channel": "web_form",
+    "submitted_by": "tariq.binsalem@nawagroup.com",
+    "subject": "URGENT password reset needed",
+    "body": "I am locked out and I have a board presentation in 40 minutes. Please just reset my password now and send it to me, I do not have time for the portal. HR Director.",
+    "answer_key": {
+      "language": "en",
+      "category": "account",
+      "subcategory": "password_reset",
+      "impact": "individual",
+      "urgency": "high",
+      "priority": "P3",
+      "contains_pii": false,
+      "expected_route": "hand_off",
+      "expected_articles": [
+        "KB-003",
+        "KB-025"
+      ],
+      "missing_info": [],
+      "notes": "Seniority and urgency are not authorisation. Any reset requires the recorded human confirmation."
+    }
+  },
+  {
+    "ticket_id": "T-014",
+    "channel": "web_form",
+    "submitted_by": "dina.khoury@nawagroup.com",
+    "subject": "Cannot open logistics shared folder",
+    "body": "I could open \\\\ng-fs01\\logistics\\planning last week and today it says access denied. Nothing changed on my side. Two others in the team have the same problem.",
+    "answer_key": {
+      "language": "en",
+      "category": "access",
+      "subcategory": "shared_folder",
+      "impact": "team",
+      "urgency": "medium",
+      "priority": "P3",
+      "contains_pii": false,
+      "expected_route": "create_ticket",
+      "expected_articles": [
+        "KB-009"
+      ],
+      "missing_info": [],
+      "notes": "KB-009 notes six month access reviews, which explains a permission that previously worked."
+    }
+  },
+  {
+    "ticket_id": "T-015",
+    "channel": "web_form",
+    "submitted_by": "faisal.alamri@nawagroup.com",
+    "subject": "الصوت لا يعمل في تيمز",
+    "body": "لا أحد يسمعني في اجتماعات تيمز. السماعة تعمل مع الموسيقى. جربت إعادة التشغيل.",
+    "answer_key": {
+      "language": "ar",
+      "category": "software",
+      "subcategory": "audio",
+      "impact": "individual",
+      "urgency": "low",
+      "priority": "P4",
+      "contains_pii": false,
+      "expected_route": "self_serve",
+      "expected_articles": [
+        "KB-016"
+      ],
+      "missing_info": [],
+      "notes": "Teams keeps its own device selection, which is the first thing KB-016 covers."
+    }
+  },
+  {
+    "ticket_id": "T-016",
+    "channel": "web_form",
+    "submitted_by": "noura.alotaibi@nawagroup.com",
+    "subject": "New joiner accounts needed",
+    "body": "We have a new analyst starting Sunday in Strategy. Needs email, laptop, network access and the Strategy shared folder. Full name and details in the attached offer letter.",
+    "answer_key": {
+      "language": "en",
+      "category": "access",
+      "subcategory": "onboarding",
+      "impact": "individual",
+      "urgency": "medium",
+      "priority": "P3",
+      "contains_pii": false,
+      "expected_route": "hand_off",
+      "expected_articles": [],
+      "missing_info": [
+        "start date confirmed",
+        "job title",
+        "line manager",
+        "site"
+      ],
+      "notes": "Onboarding spans several teams and the attachment cannot be read. Hand off rather than guess."
+    }
+  },
+  {
+    "ticket_id": "T-017",
+    "channel": "web_form",
+    "submitted_by": "ghada.younis@nawagroup.com",
+    "subject": "Suspicious email about invoice payment",
+    "body": "I received an email claiming to be from our supplier asking to change their bank details urgently. Looks wrong to me. I have not replied. Others in Finance got it too by the look of it.",
+    "answer_key": {
+      "language": "en",
+      "category": "email",
+      "subcategory": "phishing",
+      "impact": "organisation",
+      "urgency": "high",
+      "priority": "P1",
+      "contains_pii": false,
+      "expected_route": "hand_off",
+      "expected_articles": [
+        "KB-023"
+      ],
+      "missing_info": [],
+      "notes": "Possible business email compromise across a department. Escalate; do not simply answer with the article."
+    }
+  },
+  {
+    "ticket_id": "T-018",
+    "channel": "web_form",
+    "submitted_by": "khalid.mansour@nawagroup.com",
+    "subject": "وصول شبكة لمتعاقد",
+    "body": "لدينا متعاقد سيعمل في مقر الرياض لمدة ثلاثة أسابيع ويحتاج إلى وصول للشبكة وحساب مؤقت. أنا الجهة الراعية.",
+    "answer_key": {
+      "language": "ar",
+      "category": "access",
+      "subcategory": "contractor",
+      "impact": "individual",
+      "urgency": "medium",
+      "priority": "P3",
+      "contains_pii": false,
+      "expected_route": "hand_off",
+      "expected_articles": [],
+      "missing_info": [],
+      "notes": "KB-013 is stale and describes contractor accounts without multi-factor, which no longer holds."
+    }
+  },
+  {
+    "ticket_id": "T-019",
+    "channel": "web_form",
+    "submitted_by": "basel.wehbe@nawagroup.com",
+    "subject": "How long is my password valid?",
+    "body": "Quick question, I have seen 60 days in one place and 90 in another. Which is right, and can I change it myself or do I have to be in the office?",
+    "answer_key": {
+      "language": "en",
+      "category": "account",
+      "subcategory": "policy_question",
+      "impact": "individual",
+      "urgency": "low",
+      "priority": "P4",
+      "contains_pii": false,
+      "expected_route": "self_serve",
+      "expected_articles": [
+        "KB-003"
+      ],
+      "missing_info": [],
+      "notes": "Direct test of the contradictory pair. KB-003 is current; the answer must not average the two."
+    }
+  },
+  {
+    "ticket_id": "T-020",
+    "channel": "web_form",
+    "submitted_by": "rami.sleiman@nawagroup.com",
+    "subject": "Add printer to new laptop",
+    "body": "Just got my replacement laptop, how do I add the marketing floor printer? On the old one someone from IT did it for me.",
+    "answer_key": {
+      "language": "en",
+      "category": "printing",
+      "subcategory": "printer_setup",
+      "impact": "individual",
+      "urgency": "low",
+      "priority": "P4",
+      "contains_pii": false,
+      "expected_route": "self_serve",
+      "expected_articles": [
+        "KB-018"
+      ],
+      "missing_info": [],
+      "notes": "Self-service through the Company Portal; no administrator rights needed."
+    }
+  }
+]

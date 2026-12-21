@@ -1,0 +1,682 @@
+[
+  {
+    "user_id": "U001",
+    "name": "Layla Al Harbi",
+    "email": "layla.alharbi@nawagroup.com",
+    "role": "Finance Manager",
+    "department": "Finance",
+    "site": "Riyadh HQ",
+    "manager_email": null,
+    "device": {
+      "asset_tag": "NG-LT-1001",
+      "model": "Latitude 7440",
+      "assigned_on": "2023-02-11"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U002",
+    "name": "Omar Nasser",
+    "email": "omar.nasser@nawagroup.com",
+    "role": "Financial Analyst",
+    "department": "Finance",
+    "site": "Riyadh HQ",
+    "manager_email": "layla.alharbi@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1002",
+      "model": "ThinkPad T14",
+      "assigned_on": "2024-03-12"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U003",
+    "name": "Hana Suleiman",
+    "email": "hana.suleiman@nawagroup.com",
+    "role": "Accounts Payable Clerk",
+    "department": "Finance",
+    "site": "Jeddah",
+    "manager_email": "layla.alharbi@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1003",
+      "model": "ThinkPad X1",
+      "assigned_on": "2025-04-13"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U004",
+    "name": "Yousef Al Qahtani",
+    "email": "yousef.alqahtani@nawagroup.com",
+    "role": "Treasury Analyst",
+    "department": "Finance",
+    "site": "Dammam",
+    "manager_email": "layla.alharbi@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1004",
+      "model": "EliteBook 840",
+      "assigned_on": "2022-05-14"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U005",
+    "name": "Maha Darwish",
+    "email": "maha.darwish@nawagroup.com",
+    "role": "HR Business Partner",
+    "department": "HR",
+    "site": "Riyadh HQ",
+    "manager_email": null,
+    "device": {
+      "asset_tag": "NG-LT-1005",
+      "model": "MacBook Pro 14",
+      "assigned_on": "2023-06-15"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U006",
+    "name": "Tariq Bin Salem",
+    "email": "tariq.binsalem@nawagroup.com",
+    "role": "HR Director",
+    "department": "HR",
+    "site": "Riyadh HQ",
+    "manager_email": "maha.darwish@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1006",
+      "model": "Latitude 5540",
+      "assigned_on": "2024-07-16"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U007",
+    "name": "Noura Al Otaibi",
+    "email": "noura.alotaibi@nawagroup.com",
+    "role": "Recruitment Coordinator",
+    "department": "HR",
+    "site": "Jeddah",
+    "manager_email": "maha.darwish@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1007",
+      "model": "Latitude 7440",
+      "assigned_on": "2025-08-17"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U008",
+    "name": "Sami Haddad",
+    "email": "sami.haddad@nawagroup.com",
+    "role": "Payroll Officer",
+    "department": "HR",
+    "site": "Riyadh HQ",
+    "manager_email": "maha.darwish@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1008",
+      "model": "ThinkPad T14",
+      "assigned_on": "2022-09-18"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U009",
+    "name": "Fatima Al Zahrani",
+    "email": "fatima.alzahrani@nawagroup.com",
+    "role": "Procurement Specialist",
+    "department": "Procurement",
+    "site": "Riyadh HQ",
+    "manager_email": null,
+    "device": {
+      "asset_tag": "NG-LT-1009",
+      "model": "ThinkPad X1",
+      "assigned_on": "2023-01-10"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U010",
+    "name": "Khalid Mansour",
+    "email": "khalid.mansour@nawagroup.com",
+    "role": "Procurement Manager",
+    "department": "Procurement",
+    "site": "Dammam",
+    "manager_email": "fatima.alzahrani@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1010",
+      "model": "EliteBook 840",
+      "assigned_on": "2024-02-11"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U011",
+    "name": "Rana Ibrahim",
+    "email": "rana.ibrahim@nawagroup.com",
+    "role": "Contracts Officer",
+    "department": "Procurement",
+    "site": "Dubai",
+    "manager_email": "fatima.alzahrani@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1011",
+      "model": "MacBook Pro 14",
+      "assigned_on": "2025-03-12"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U012",
+    "name": "Bilal Farouk",
+    "email": "bilal.farouk@nawagroup.com",
+    "role": "Warehouse Supervisor",
+    "department": "Operations",
+    "site": "Dammam",
+    "manager_email": null,
+    "device": {
+      "asset_tag": "NG-LT-1012",
+      "model": "Latitude 5540",
+      "assigned_on": "2022-04-13"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "team"
+  },
+  {
+    "user_id": "U013",
+    "name": "Salma Rashid",
+    "email": "salma.rashid@nawagroup.com",
+    "role": "Operations Coordinator",
+    "department": "Operations",
+    "site": "Jeddah",
+    "manager_email": "bilal.farouk@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1013",
+      "model": "Latitude 7440",
+      "assigned_on": "2023-05-14"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U014",
+    "name": "Ahmed Al Dosari",
+    "email": "ahmed.aldosari@nawagroup.com",
+    "role": "Plant Operations Lead",
+    "department": "Operations",
+    "site": "Khobar",
+    "manager_email": "bilal.farouk@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1014",
+      "model": "ThinkPad T14",
+      "assigned_on": "2024-06-15"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "team"
+  },
+  {
+    "user_id": "U015",
+    "name": "Dina Khoury",
+    "email": "dina.khoury@nawagroup.com",
+    "role": "Logistics Planner",
+    "department": "Operations",
+    "site": "Jeddah",
+    "manager_email": "bilal.farouk@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1015",
+      "model": "ThinkPad X1",
+      "assigned_on": "2025-07-16"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U016",
+    "name": "Faisal Al Amri",
+    "email": "faisal.alamri@nawagroup.com",
+    "role": "Field Engineer",
+    "department": "Operations",
+    "site": "Dammam",
+    "manager_email": "bilal.farouk@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1016",
+      "model": "EliteBook 840",
+      "assigned_on": "2022-08-17"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U017",
+    "name": "Reem Saad",
+    "email": "reem.saad@nawagroup.com",
+    "role": "Sales Executive",
+    "department": "Sales",
+    "site": "Riyadh HQ",
+    "manager_email": null,
+    "device": {
+      "asset_tag": "NG-LT-1017",
+      "model": "MacBook Pro 14",
+      "assigned_on": "2023-09-18"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U018",
+    "name": "Majid Al Shehri",
+    "email": "majid.alshehri@nawagroup.com",
+    "role": "Regional Sales Manager",
+    "department": "Sales",
+    "site": "Jeddah",
+    "manager_email": "reem.saad@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1018",
+      "model": "Latitude 5540",
+      "assigned_on": "2024-01-10"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "team"
+  },
+  {
+    "user_id": "U019",
+    "name": "Lina Aziz",
+    "email": "lina.aziz@nawagroup.com",
+    "role": "Inside Sales Rep",
+    "department": "Sales",
+    "site": "Dubai",
+    "manager_email": "reem.saad@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1019",
+      "model": "Latitude 7440",
+      "assigned_on": "2025-02-11"
+    },
+    "privileged": false,
+    "account_status": "locked",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U020",
+    "name": "Zaid Halabi",
+    "email": "zaid.halabi@nawagroup.com",
+    "role": "Account Manager",
+    "department": "Sales",
+    "site": "Cairo",
+    "manager_email": "reem.saad@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1020",
+      "model": "ThinkPad T14",
+      "assigned_on": "2022-03-12"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U021",
+    "name": "Amal Bakr",
+    "email": "amal.bakr@nawagroup.com",
+    "role": "Legal Counsel",
+    "department": "Legal",
+    "site": "Riyadh HQ",
+    "manager_email": null,
+    "device": {
+      "asset_tag": "NG-LT-1021",
+      "model": "ThinkPad X1",
+      "assigned_on": "2023-04-13"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U022",
+    "name": "Hussein Attieh",
+    "email": "hussein.attieh@nawagroup.com",
+    "role": "Paralegal",
+    "department": "Legal",
+    "site": "Riyadh HQ",
+    "manager_email": "amal.bakr@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1022",
+      "model": "EliteBook 840",
+      "assigned_on": "2024-05-14"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U023",
+    "name": "Ghada Younis",
+    "email": "ghada.younis@nawagroup.com",
+    "role": "Compliance Officer",
+    "department": "Legal",
+    "site": "Dubai",
+    "manager_email": "amal.bakr@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1023",
+      "model": "MacBook Pro 14",
+      "assigned_on": "2025-06-15"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U024",
+    "name": "Waleed Al Ghamdi",
+    "email": "waleed.alghamdi@nawagroup.com",
+    "role": "Facilities Coordinator",
+    "department": "Facilities",
+    "site": "Riyadh HQ",
+    "manager_email": null,
+    "device": {
+      "asset_tag": "NG-LT-1024",
+      "model": "Latitude 5540",
+      "assigned_on": "2022-07-16"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "team"
+  },
+  {
+    "user_id": "U025",
+    "name": "Suha Mroueh",
+    "email": "suha.mroueh@nawagroup.com",
+    "role": "Front Desk Officer",
+    "department": "Facilities",
+    "site": "Jeddah",
+    "manager_email": "waleed.alghamdi@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1025",
+      "model": "Latitude 7440",
+      "assigned_on": "2023-08-17"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U026",
+    "name": "Nabil Kanaan",
+    "email": "nabil.kanaan@nawagroup.com",
+    "role": "Maintenance Technician",
+    "department": "Facilities",
+    "site": "Dammam",
+    "manager_email": "waleed.alghamdi@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1026",
+      "model": "ThinkPad T14",
+      "assigned_on": "2024-09-18"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U027",
+    "name": "Aisha Al Subaie",
+    "email": "aisha.alsubaie@nawagroup.com",
+    "role": "Marketing Specialist",
+    "department": "Marketing",
+    "site": "Riyadh HQ",
+    "manager_email": null,
+    "device": {
+      "asset_tag": "NG-LT-1027",
+      "model": "ThinkPad X1",
+      "assigned_on": "2025-01-10"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U028",
+    "name": "Rami Sleiman",
+    "email": "rami.sleiman@nawagroup.com",
+    "role": "Content Producer",
+    "department": "Marketing",
+    "site": "Riyadh HQ",
+    "manager_email": "aisha.alsubaie@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1028",
+      "model": "EliteBook 840",
+      "assigned_on": "2022-02-11"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U029",
+    "name": "Huda Barakat",
+    "email": "huda.barakat@nawagroup.com",
+    "role": "Events Coordinator",
+    "department": "Marketing",
+    "site": "Dubai",
+    "manager_email": "aisha.alsubaie@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1029",
+      "model": "MacBook Pro 14",
+      "assigned_on": "2023-03-12"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U030",
+    "name": "Adel Turki",
+    "email": "adel.turki@nawagroup.com",
+    "role": "Data Analyst",
+    "department": "Strategy",
+    "site": "Riyadh HQ",
+    "manager_email": null,
+    "device": {
+      "asset_tag": "NG-LT-1030",
+      "model": "Latitude 5540",
+      "assigned_on": "2024-04-13"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U031",
+    "name": "Sara Nabhan",
+    "email": "sara.nabhan@nawagroup.com",
+    "role": "Strategy Associate",
+    "department": "Strategy",
+    "site": "Riyadh HQ",
+    "manager_email": "adel.turki@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1031",
+      "model": "Latitude 7440",
+      "assigned_on": "2025-05-14"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U032",
+    "name": "Basel Wehbe",
+    "email": "basel.wehbe@nawagroup.com",
+    "role": "Business Analyst",
+    "department": "Strategy",
+    "site": "Khobar",
+    "manager_email": "adel.turki@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1032",
+      "model": "ThinkPad T14",
+      "assigned_on": "2022-06-15"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U033",
+    "name": "Mona Sharaf",
+    "email": "mona.sharaf@nawagroup.com",
+    "role": "Customer Service Agent",
+    "department": "Customer Care",
+    "site": "Jeddah",
+    "manager_email": null,
+    "device": {
+      "asset_tag": "NG-LT-1033",
+      "model": "ThinkPad X1",
+      "assigned_on": "2023-07-16"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U034",
+    "name": "Ziad Antoun",
+    "email": "ziad.antoun@nawagroup.com",
+    "role": "Customer Service Lead",
+    "department": "Customer Care",
+    "site": "Jeddah",
+    "manager_email": "mona.sharaf@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1034",
+      "model": "EliteBook 840",
+      "assigned_on": "2024-08-17"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "team"
+  },
+  {
+    "user_id": "U035",
+    "name": "Rasha Jaber",
+    "email": "rasha.jaber@nawagroup.com",
+    "role": "Quality Auditor",
+    "department": "Customer Care",
+    "site": "Cairo",
+    "manager_email": "mona.sharaf@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1035",
+      "model": "MacBook Pro 14",
+      "assigned_on": "2025-09-18"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U036",
+    "name": "Hatem Fahmy",
+    "email": "hatem.fahmy@nawagroup.com",
+    "role": "Service Desk Analyst",
+    "department": "IT",
+    "site": "Riyadh HQ",
+    "manager_email": null,
+    "device": {
+      "asset_tag": "NG-LT-1036",
+      "model": "Latitude 5540",
+      "assigned_on": "2022-01-10"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U037",
+    "name": "Nadia Salloum",
+    "email": "nadia.salloum@nawagroup.com",
+    "role": "Service Desk Analyst",
+    "department": "IT",
+    "site": "Jeddah",
+    "manager_email": "hatem.fahmy@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1037",
+      "model": "Latitude 7440",
+      "assigned_on": "2023-02-11"
+    },
+    "privileged": false,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U038",
+    "name": "Imad Kassem",
+    "email": "imad.kassem@nawagroup.com",
+    "role": "Systems Administrator",
+    "department": "IT",
+    "site": "Riyadh HQ",
+    "manager_email": "hatem.fahmy@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1038",
+      "model": "ThinkPad T14",
+      "assigned_on": "2024-03-12"
+    },
+    "privileged": true,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U039",
+    "name": "Yara Chalhoub",
+    "email": "yara.chalhoub@nawagroup.com",
+    "role": "Identity Administrator",
+    "department": "IT",
+    "site": "Riyadh HQ",
+    "manager_email": "hatem.fahmy@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1039",
+      "model": "ThinkPad X1",
+      "assigned_on": "2025-04-13"
+    },
+    "privileged": true,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  },
+  {
+    "user_id": "U040",
+    "name": "Samir Boutros",
+    "email": "samir.boutros@nawagroup.com",
+    "role": "IT Manager",
+    "department": "IT",
+    "site": "Riyadh HQ",
+    "manager_email": "hatem.fahmy@nawagroup.com",
+    "device": {
+      "asset_tag": "NG-LT-1040",
+      "model": "EliteBook 840",
+      "assigned_on": "2022-05-14"
+    },
+    "privileged": true,
+    "account_status": "active",
+    "default_impact_scope": "individual"
+  }
+]

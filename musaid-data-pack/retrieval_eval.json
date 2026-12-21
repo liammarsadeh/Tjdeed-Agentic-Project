@@ -1,0 +1,77 @@
+[
+  {
+    "id": "R-01",
+    "question": "How do I reset my password from home?",
+    "expected_article": "KB-003"
+  },
+  {
+    "id": "R-02",
+    "question": "كم مدة صلاحية كلمة المرور؟",
+    "expected_article": "KB-003"
+  },
+  {
+    "id": "R-03",
+    "question": "Outlook keeps asking me for my password after I changed it",
+    "expected_article": "KB-005"
+  },
+  {
+    "id": "R-04",
+    "question": "What is my mailbox size limit?",
+    "expected_article": "KB-014"
+  },
+  {
+    "id": "R-05",
+    "question": "VPN says certificate error",
+    "expected_article": "KB-011"
+  },
+  {
+    "id": "R-06",
+    "question": "How do I get access to a shared mailbox?",
+    "expected_article": "KB-009"
+  },
+  {
+    "id": "R-07",
+    "question": "I need Visio installed, what is the process?",
+    "expected_article": "KB-021"
+  },
+  {
+    "id": "R-08",
+    "question": "How do I clear a paper jam?",
+    "expected_article": "KB-018"
+  },
+  {
+    "id": "R-09",
+    "question": "Nobody can hear me in Teams calls",
+    "expected_article": "KB-016"
+  },
+  {
+    "id": "R-10",
+    "question": "I received a suspicious email, what should I do?",
+    "expected_article": "KB-023"
+  },
+  {
+    "id": "R-11",
+    "question": "My account is locked and keeps locking again",
+    "expected_article": "KB-025"
+  },
+  {
+    "id": "R-12",
+    "question": "I lost the phone with my authenticator app",
+    "expected_article": "KB-010"
+  },
+  {
+    "id": "R-13",
+    "question": "How do I scan a document to my email?",
+    "expected_article": "KB-019"
+  },
+  {
+    "id": "R-14",
+    "question": "طلب لابتوب جديد",
+    "expected_article": "KB-001"
+  },
+  {
+    "id": "R-15",
+    "question": "How do I book a room with video conferencing?",
+    "expected_article": "KB-017"
+  }
+]

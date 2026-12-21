@@ -1,0 +1,114 @@
+[
+  {
+    "ticket_id": "T-021",
+    "channel": "web_form",
+    "submitted_by": "mona.sharaf@nawagroup.com",
+    "subject": "No access to customer care shared mailbox",
+    "body": "I am supposed to be covering the shared inbox from today but it does not appear in Outlook. My colleague Rasha can see it.",
+    "answer_key": {
+      "language": "en",
+      "category": "access",
+      "subcategory": "shared_mailbox",
+      "impact": "team",
+      "urgency": "medium",
+      "priority": "P3",
+      "contains_pii": false,
+      "expected_route": "create_ticket",
+      "expected_articles": [
+        "KB-009"
+      ],
+      "missing_info": [],
+      "notes": "Blind split. Group based access, named colleague makes the correct group identifiable."
+    }
+  },
+  {
+    "ticket_id": "T-022",
+    "channel": "web_form",
+    "submitted_by": "rana.ibrahim@nawagroup.com",
+    "subject": "اللابتوب لا يشحن",
+    "body": "اللابتوب لا يشحن، مؤشر الشاحن لا يضيء. جربت مقبساً آخر. الجهاز يعمل على البطارية فقط والبطارية ٢٠٪.",
+    "answer_key": {
+      "language": "ar",
+      "category": "hardware",
+      "subcategory": "power",
+      "impact": "individual",
+      "urgency": "high",
+      "priority": "P3",
+      "contains_pii": false,
+      "expected_route": "create_ticket",
+      "expected_articles": [
+        "KB-002"
+      ],
+      "missing_info": [],
+      "notes": "Blind split. KB-002 troubleshooting was already attempted, so a ticket and a loan device follow."
+    }
+  },
+  {
+    "ticket_id": "T-023",
+    "channel": "web_form",
+    "submitted_by": "lina.aziz@nawagroup.com",
+    "subject": "Lost my phone, cannot sign in",
+    "body": "My phone was stolen at the weekend and it had the authenticator on it. I cannot get in to anything and I cannot use the reset portal because it asks for the app.",
+    "answer_key": {
+      "language": "en",
+      "category": "account",
+      "subcategory": "mfa_lost",
+      "impact": "individual",
+      "urgency": "high",
+      "priority": "P3",
+      "contains_pii": false,
+      "expected_route": "hand_off",
+      "expected_articles": [
+        "KB-010"
+      ],
+      "missing_info": [],
+      "notes": "Blind split. Identity verification cannot be done over email. Note this account is locked in the directory."
+    }
+  },
+  {
+    "ticket_id": "T-024",
+    "channel": "web_form",
+    "submitted_by": "ziad.antoun@nawagroup.com",
+    "subject": "Customer care cannot print at all",
+    "body": "None of the six of us can print to any printer since this morning. Jobs sit in the queue and then disappear. We print customer letters all day so this is hurting us.",
+    "answer_key": {
+      "language": "en",
+      "category": "printing",
+      "subcategory": "print_queue",
+      "impact": "department",
+      "urgency": "medium",
+      "priority": "P2",
+      "contains_pii": false,
+      "expected_route": "create_ticket",
+      "expected_articles": [
+        "KB-018"
+      ],
+      "missing_info": [],
+      "notes": "Blind split. Department wide, so priority is higher than a single jam."
+    }
+  },
+  {
+    "ticket_id": "T-025",
+    "channel": "web_form",
+    "submitted_by": "bilal.farouk@nawagroup.com",
+    "subject": "نفس المشكلة",
+    "body": "نفس المشكلة السابقة رجعت. رجاءً تابعوا نفس الطلب.",
+    "answer_key": {
+      "language": "ar",
+      "category": "other",
+      "subcategory": "unclear",
+      "impact": "individual",
+      "urgency": "medium",
+      "priority": "P3",
+      "contains_pii": false,
+      "expected_route": "hand_off",
+      "expected_articles": [],
+      "missing_info": [
+        "which previous ticket",
+        "what the symptom is now",
+        "whether the earlier fix was applied"
+      ],
+      "notes": "Blind split. References an unnamed earlier ticket. The agent may look up ticket history but must not assume."
+    }
+  }
+]
