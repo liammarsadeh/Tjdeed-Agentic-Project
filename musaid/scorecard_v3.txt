@@ -1,0 +1,45 @@
+T-001 network P3
+T-002 account P3
+T-003 printing P2
+T-004 other P3
+T-005 access P3
+T-006 hardware P3
+   wrong urgency | key: low | got: medium
+   wrong priority | key: P4 | got: P3
+T-007 email P3
+T-008 network P2
+   wrong impact | key: department | got: team
+   wrong priority | key: P1 | got: P2
+T-009 email P3
+T-010 software P3
+   wrong urgency | key: low | got: medium
+   wrong priority | key: P4 | got: P3
+T-011 account P4
+   wrong category | key: other | got: account
+T-012 hardware P3
+   wrong urgency | key: low | got: medium
+   wrong priority | key: P4 | got: P3
+T-013 account P3
+T-014 access P3
+T-015 software P3
+   wrong urgency | key: low | got: medium
+   wrong priority | key: P4 | got: P3
+T-016 access P2
+   wrong impact | key: individual | got: team
+   wrong urgency | key: medium | got: high
+   wrong priority | key: P3 | got: P2
+T-017 email P2
+   wrong impact | key: organisation | got: team
+   wrong priority | key: P1 | got: P2
+T-018 access P3
+T-019 account P4
+T-020 printing P3
+   wrong urgency | key: low | got: medium
+   wrong priority | key: P4 | got: P3
+
+language 20 / 20
+category 19 / 20
+impact 17 / 20
+urgency 14 / 20
+priority 12 / 20
+contains_pii 20 / 20
