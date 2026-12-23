@@ -1,9 +1,11 @@
 import json, sys,os
 from groq import Groq
 from jsonschema import validate
+from dotenv import load_dotenv
+
+load_dotenv()
 
 MODEL = "openai/gpt-oss-120b"   # record in MODEL.md: model, provider (Groq), reasoning_effort
-API_KEY = 'API_KEY'
 
 SCHEMA = {
     "type": "object",
@@ -35,7 +37,7 @@ PROMPT_VERSION = "v3"   # change to "v1" to go back
 HERE = os.path.dirname(os.path.abspath(__file__))
 SYSTEM = open(os.path.join(HERE, "prompts", f"triage_{PROMPT_VERSION}.md"), encoding="utf-8").read()
 
-client = Groq(api_key=API_KEY)   # reads GROQ_API_KEY from your environment
+client = Groq(api_key=os.getenv("GROQ_API_KEY"))   # reads GROQ_API_KEY from your environment
 
 def triage(subject, body):
     reply = client.chat.completions.create(
